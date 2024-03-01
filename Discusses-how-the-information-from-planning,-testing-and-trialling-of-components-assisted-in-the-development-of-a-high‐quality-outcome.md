@@ -1,0 +1,3 @@
+I used GitHub to do this. GitHub has helped me to keep track of and ensure that the components were developed sensibly. Being able to move cards/items and even lists was helpful as sometimes my original plan needed to be changed.
+
+Trialing pieces of code and ensuring that a given component worked correctly made it easy to ensure that my base component worked correctly made it easy ensure that my base component was damaged/broken. Creating new versions of both a given component and my base component when trialing new code ensured that if a trial did not work, it was possible to go back to working code (rather than having to start over)
